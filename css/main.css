@@ -56,9 +56,21 @@
     box-sizing: border-box;
 }
 
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+
+
 body {
   margin: 0;
-  padding: 0;
+  padding: 78px 0 0 0;
   font-size: 16px;
   line-height: 1.5;
   text-align: left;
@@ -306,6 +318,10 @@ hr {
 
 .navbar {
   position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
@@ -315,14 +331,14 @@ hr {
   -ms-flex-align: center;
   align-items: center;
   padding: 25px 3rem;
-  z-index: 1000;
   width: 100%;
   height: 78px;
-  transition: all ease-in-out 0.5s;
-  -webkit-transition: all ease-in-out 0.5s;
-  -moz-transition: all ease-in-out 0.5s;
-  -ms-transition: all ease-in-out 0.5s;
-  -o-transition: all ease-in-out 0.5s;
+  margin: 0;
+  transition: all ease-in-out 0.3s;
+  -webkit-transition: all ease-in-out 0.3s;
+  -moz-transition: all ease-in-out 0.3s;
+  -ms-transition: all ease-in-out 0.3s;
+  -o-transition: all ease-in-out 0.3s;
 }
 
 .navbar .navbar-bars {
@@ -337,7 +353,7 @@ hr {
   font-size: 1.50rem;
   line-height: inherit;
   white-space: nowrap;
-  color: #fff;
+  color: #000;
   font-family: "Lobster";
   font-size: 22px;
   text-align: center;
@@ -363,9 +379,10 @@ hr {
   font-size: 1.25rem;
   line-height: inherit;
   white-space: nowrap;
-  color: #ea1350;
+  color: #000;
   font-family: "Lobster", cursive;
   font-size: 27px;
+  transition: color 0.3s ease;
 }
 
 .navbar .navbar-item ul {
@@ -391,7 +408,7 @@ hr {
   display: block;
   width: 0;
   height: 2px;
-  background: #fff;
+  background: #000;
   margin-top: 10px;
   transition: width .3s;
   -webkit-transition: width .3s;
@@ -411,12 +428,13 @@ hr {
   font-size: 14px;
   text-transform: uppercase;
   font-weight: bold;
-  color: #FFF;
+  color: #000;
+  transition: color 0.3s ease, font-size 0.3s ease;
 }
 
 .navbar .btn-login {
-  border: 2px solid #fff;
-  color: #fff;
+  border: 2px solid #000;
+  color: #000;
   background: transparent;
   cursor: pointer;
   padding: 10px 32px;
@@ -424,11 +442,14 @@ hr {
   font-weight: bold;
   margin-top: -20px;
   border-radius: 50px;
-  -webkit-transition: .4s ease-in;
+  transition: all 0.3s ease;
+  -webkit-transition: all 0.3s ease;
   -moz-transition: .4s ease-in;
   -ms-transition: .4s ease-in;
   -o-transition: .4s ease-in;
   transition: .4s ease-in;
+  position: relative;
+  overflow: hidden;
 }
 
 .navbar.scrolled {
@@ -443,7 +464,7 @@ hr {
 }
 
 .navbar.scrolled ul li a {
-  color: #090924 !important;
+  color: #ea1350 !important;
   font-size: 13px;
 }
 
@@ -454,6 +475,129 @@ hr {
 .navbar.scrolled .btn-login {
   border: 2px solid #ea1350;
   color: #ea1350;
+  position: relative;
+  overflow: hidden;
+}
+
+.navbar.scrolled .btn-login::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #ea1350;
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+  z-index: -1;
+}
+
+.navbar.scrolled .btn-login:hover::before {
+  transform: translateX(0);
+}
+
+.navbar.scrolled .btn-login:hover {
+  color: #fff;
+  border: 2px solid #ea1350;
+  box-shadow: 0px 4px 4px rgba(0,0,0,0.3);
+}
+
+/* Gallery, News, Destination, Single-Destination Pages Navbar - White Text */
+.navbar.gallery-navbar .navbar-bars .navbar-title,
+.navbar.gallery-navbar .navbar-item .navbar-title,
+.navbar.news-navbar .navbar-bars .navbar-title,
+.navbar.news-navbar .navbar-item .navbar-title,
+.navbar.destination-navbar .navbar-bars .navbar-title,
+.navbar.destination-navbar .navbar-item .navbar-title,
+.navbar.single-destination-navbar .navbar-bars .navbar-title,
+.navbar.single-destination-navbar .navbar-item .navbar-title {
+  color: #fff !important;
+}
+
+.navbar.gallery-navbar .navbar-item ul li a,
+.navbar.news-navbar .navbar-item ul li a,
+.navbar.destination-navbar .navbar-item ul li a,
+.navbar.single-destination-navbar .navbar-item ul li a {
+  color: #fff !important;
+}
+
+.navbar.gallery-navbar .btn-login,
+.navbar.news-navbar .btn-login,
+.navbar.destination-navbar .btn-login,
+.navbar.single-destination-navbar .btn-login {
+  border: 2px solid #fff !important;
+  color: #fff !important;
+}
+
+.navbar.gallery-navbar .btn-login::before,
+.navbar.news-navbar .btn-login::before,
+.navbar.destination-navbar .btn-login::before,
+.navbar.single-destination-navbar .btn-login::before {
+  background: #fff;
+}
+
+.navbar.gallery-navbar .btn-login:hover,
+.navbar.news-navbar .btn-login:hover,
+.navbar.destination-navbar .btn-login:hover,
+.navbar.single-destination-navbar .btn-login:hover {
+  color: #000 !important;
+  border: 2px solid #fff !important;
+}
+
+.navbar.gallery-navbar ul li a:after,
+.navbar.news-navbar ul li a:after,
+.navbar.destination-navbar ul li a:after,
+.navbar.single-destination-navbar ul li a:after {
+  background: #fff !important;
+}
+
+/* Gallery, News, Destination, Single-Destination Pages Navbar - Scrolled State */
+.navbar.gallery-navbar.scrolled .navbar-bars .navbar-title,
+.navbar.gallery-navbar.scrolled .navbar-item .navbar-title,
+.navbar.news-navbar.scrolled .navbar-bars .navbar-title,
+.navbar.news-navbar.scrolled .navbar-item .navbar-title,
+.navbar.destination-navbar.scrolled .navbar-bars .navbar-title,
+.navbar.destination-navbar.scrolled .navbar-item .navbar-title,
+.navbar.single-destination-navbar.scrolled .navbar-bars .navbar-title,
+.navbar.single-destination-navbar.scrolled .navbar-item .navbar-title {
+  color: #ea1350 !important;
+}
+
+.navbar.gallery-navbar.scrolled .navbar-item ul li a,
+.navbar.news-navbar.scrolled .navbar-item ul li a,
+.navbar.destination-navbar.scrolled .navbar-item ul li a,
+.navbar.single-destination-navbar.scrolled .navbar-item ul li a {
+  color: #ea1350 !important;
+}
+
+.navbar.gallery-navbar.scrolled .btn-login,
+.navbar.news-navbar.scrolled .btn-login,
+.navbar.destination-navbar.scrolled .btn-login,
+.navbar.single-destination-navbar.scrolled .btn-login {
+  border: 2px solid #ea1350 !important;
+  color: #ea1350 !important;
+}
+
+.navbar.gallery-navbar.scrolled .btn-login::before,
+.navbar.news-navbar.scrolled .btn-login::before,
+.navbar.destination-navbar.scrolled .btn-login::before,
+.navbar.single-destination-navbar.scrolled .btn-login::before {
+  background: #ea1350;
+}
+
+.navbar.gallery-navbar.scrolled .btn-login:hover,
+.navbar.news-navbar.scrolled .btn-login:hover,
+.navbar.destination-navbar.scrolled .btn-login:hover,
+.navbar.single-destination-navbar.scrolled .btn-login:hover {
+  color: #fff !important;
+  border: 2px solid #ea1350 !important;
+}
+
+.navbar.gallery-navbar.scrolled ul li a:after,
+.navbar.news-navbar.scrolled ul li a:after,
+.navbar.destination-navbar.scrolled ul li a:after,
+.navbar.single-destination-navbar.scrolled ul li a:after {
+  background: #f25601 !important;
 }
 
 .navbar.scrolled ul li a:after {
@@ -464,10 +608,26 @@ hr {
   width: 100%;
 }
 
+.navbar .btn-login::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #000;
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+  z-index: -1;
+}
+
+.navbar .btn-login:hover::before {
+  transform: translateX(0);
+}
+
 .navbar .btn-login:hover {
-  background: #ea1350;
-  color: #FFF;
-  border: 2px solid #ea1350;
+  color: #fff;
+  border: 2px solid #000;
   box-shadow: 0px 4px 4px rgba(0,0,0,0.3);
 }
 

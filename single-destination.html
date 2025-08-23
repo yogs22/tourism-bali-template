@@ -1,44 +1,47 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<meta http-equiv="X-UA-Compatible" content="ie=edge">
-	<title>Elephant Safari Park - Bali Travel Time</title>
+	<title>코끼리 사파리 공원 - 트립페이지</title>
 	<link rel="icon" type="image/png" href="img/icon/bavel.png">
 
 	<!-- Meta Description -->
-	<meta name="description" content="Bali Travel Time">
-	<meta name="keywords" content="Travel, Bali, Tourism">
+	<meta name="description" content="트립페이지 - 여행 상품 판매 및 여행 정보 제공">
+	<meta name="keywords" content="여행, 여행상품, 여행사, 여행정보, 여행가이드">
 	<meta name="robots" content="index, nofollow">
-	<meta name="web_author" content="Yogi Prasertawan">
-	<meta name="language" content="Indonesian">  
+	<meta name="web_author" content="트립페이지">
+	<meta name="language" content="Korean">  
 
 	<!-- Import Icon -->
   	<link rel="stylesheet" type="text/css" href="css/ionicons.min.css">
 
 	<!-- Import Style -->
 	<link rel="stylesheet" type="text/css" href="css/main.css">
-	<link rel="stylesheet" type="text/css" href="css/swipe.min.css">
+	    <link rel="stylesheet" type="text/css" href="css/swiper.css">
+    
+
+	
 
 </head>
 <body style="background: #e6eaed;">
 
 <!-- Navbar -->
-<nav class="navbar">
+<nav class="navbar single-destination-navbar">
 	<div class="container">
 		<div class="navbar-bars">
 			<a href="#" class="navbar-title sidebar-toggle" style="padding: 0;"><i class="ion-navicon-round"></i></a>
-        	<a href="index.html" class="navbar-title" style="color: white;">Bali Travel Time</a>
+        	<a href="index.html" class="navbar-title">트립페이지</a>
 		</div>
 		<div class="navbar-item">
-			<a href="index.html" class="navbar-title" style="color: white;">Bali Travel Time</a>
+			<a href="index.html" class="navbar-title">트립페이지</a>
 			<ul>
-		        <li><a href="destination.html">Destination</a></li>
-			    <li><a href="gallery.html">Gallery</a></li>
-			    <li><a href="index.html#discover">Discover</a></li>
-			    <li><a href="news.html"> News</a></li>
-				<li><button class="btn-login" id="openLogin">LOGIN</button></li>
+		        <li><a href="destination.html">여행지</a></li>
+			    <li><a href="gallery.html">갤러리</a></li>
+			    <li><a data-slide="slides" data-slide-target="#discover">상품소개</a></li>
+			    <li><a href="news.html">뉴스</a></li>
+				<li><button class="btn-login" id="openLogin">로그인</button></li>
   		  	</ul>
 		</div>
 	</div>
@@ -48,12 +51,12 @@
 <div class="sidebar">
 <ul class="sidebar-list">
 	<li><a href="" class="close"><span class="ion-android-close"></span></a></li>
-	<li class="sidebar-list-hover"><a href="index.html">Home</a></li>
-    <li class="sidebar-list-hover"><a href="destination.html">Destination</a></li>
-    <li class="sidebar-list-hover"><a href="gallery.html">Gallery</a></li>
-    <li class="sidebar-list-hover"><a href="index.html#discover">Discover</a></li>
-    <li class="sidebar-list-hover"><a href="news.html"> News</a></li>
-    <li><a class="btn btn-orange btn-round" href="login.html"> Login</a></li>
+	<li class="sidebar-list-hover"><a href="index.html">홈</a></li>
+    <li class="sidebar-list-hover"><a href="destination.html">여행지</a></li>
+    <li class="sidebar-list-hover"><a href="gallery.html">갤러리</a></li>
+    <li class="sidebar-list-hover"><a href="index.html#discover">상품소개</a></li>
+    <li class="sidebar-list-hover"><a href="news.html">뉴스</a></li>
+    <li><a class="btn btn-orange btn-round" href="login.html">로그인</a></li>
 </ul>                    
 </div>
 
@@ -68,20 +71,20 @@
 	</div>
 	<div class="login">
 		<h3 class="text-center">
-			Bavel Log In
+			트립페이지 로그인
 		</h3>
 		<div class="form-input">
-			<label>Email</label> <br>
+			<label>이메일</label> <br>
 			<input type="email" name="" class="form-control">
 		</div>
 		<div class="form-input">
-			<label>Password</label> <br>
+			<label>비밀번호</label> <br>
 			<input type="password" name="" class="form-control">
 		</div>
 		<div class="form-input">
-			<button type="submit" class="btn btn-login">Log In</button>
+			<button type="submit" class="btn btn-login">로그인</button>
 		</div>
-		<a href="" class="text-center">Don't have account ? Register now</a>
+		<a href="" class="text-center">계정이 없으신가요? 회원가입하기</a>
 	</div>
 </div>
 
@@ -94,7 +97,7 @@
 		<img src="img/elephant.jpg">
 		<div class="overlay">
 			<div class="desc">
-				<h3>Elephant Safari Park</h3>
+				<h3>코끼리 사파리 공원</h3>
 				<span class="ion-ios-star checked"></span>
 				<span class="ion-ios-star checked"></span>
 				<span class="ion-ios-star checked"></span>
@@ -106,94 +109,100 @@
 	<div class="body">
 		<div class="panel">
 			<div class="panel-header">
-				<span class="ion-android-clipboard"></span>&nbsp; Detail Ticket
+				<span class="ion-android-clipboard"></span>&nbsp; 티켓 상세정보
 			</div>
 			<div class="panel-body">
 				<div class="detail">
 					<div class="col-1">
 						<div class="col">
-							<span class="ion-clock"></span> 08.00 - 16.000
+							<span class="ion-clock"></span> 08:00 - 16:00
 						</div>
 						<div class="col">
-							<span class="ion-person-stalker"></span> Min 1 | Max 15 Pax
+							<span class="ion-person-stalker"></span> 최소 1명 | 최대 15명
 						</div>
 						<div class="col">
-							<span class="ion-model-s"></span> Transport
+							<span class="ion-model-s"></span> 교통편 포함
 						</div>
 						<div class="col">
-							<span class="ion-pizza"></span> Breakfast
+							<span class="ion-pizza"></span> 아침식사 포함
 						</div>
 					</div>
 					<div class="col-2">
-						<b>Star From</b>
-						<h2><b style="color: #f25601">Rp. 120.000 </b><small>/ Pax</small></h2> <br>
-						<a href="" data-slide="slides" data-slide-target="#find" class="btn-ticket btn-orange">Find Ticket</a>
+						<b>시작가</b>
+						<h2><b style="color: #f25601">₩ 120,000 </b><small>/ 1인</small></h2> <br>
+						<a href="" data-slide="slides" data-slide-target="#find" class="btn-ticket btn-orange">티켓 찾기</a>
 					</div>
 				</div>
 			</div>
 		</div>
 		<div class="panel">
 			<div class="panel-header">
-				<span class="ion-ios-bookmarks"></span>&nbsp; Description
+				<span class="ion-ios-bookmarks"></span>&nbsp; 상품 설명
 			</div>
 			<div class="panel-body">
-				<p>    Visit to Elephant Safari Park, to learn about the diversity and ancestry of the elephants
-    Museum and Elephant Discovery Information Centre, to see over 1000 fossils such as skulls, horns, and tusks
-    Feed the adult and baby elephants </p>
-    <p> A chance to watch the animal show, which features stunts, sports, and audience interaction
-    Admission fee, insurance, and transfer service included
-    Buffet lunch at Taro Restaurant included Your Bali getaway is about to become much more thrilling thanks to this world-renowned spot. Depart from the bustling areas for a while and have an adventure in Elephant Safari Park.</p>
+				<p>    코끼리 사파리 공원을 방문하여 코끼리의 다양성과 혈통에 대해 알아보세요
+    박물관과 코끼리 발견 정보 센터에서 두개골, 뿔, 엄니 등 1000개 이상의 화석을 볼 수 있습니다
+    성체와 아기 코끼리에게 먹이를 주세요 </p>
+    <p> 곡예, 스포츠, 관객 참여가 특징인 동물 쇼를 볼 수 있는 기회
+    입장료, 보험, 픽업 서비스 포함
+    타로 레스토랑에서 뷔페 점심 포함 당신의 발리 여행이 이 세계적으로 유명한 장소 덕분에 훨씬 더 스릴 넘치게 될 것입니다. 번잡한 지역에서 잠시 벗어나 코끼리 사파리 공원에서 모험을 떠나보세요.</p>
 			</div>
 		</div>
 		<div class="panel">
 			<div class="panel-header">
-				<span class="ion-ios-bookmarks"></span>&nbsp; Higlight
+				<span class="ion-ios-bookmarks"></span>&nbsp; 하이라이트
 			</div>
 			<div class="panel-body">
 				<ul>
-				    <li>Visit to Elephant Safari Park, to learn about the diversity and ancestry of the elephants</li>
-				    <li>Museum and Elephant Discovery Information Centre, to see over 1000 fossils such as skulls, horns, and tusks</li>
-				    <li>Feed the adult and baby elephants</li>
-				    <li>A chance to watch the animal show, which features stunts, sports, and audience interaction</li>
-				    <li>Admission fee, insurance, and transfer service included</li>
-				    <li>Buffet lunch at Taro Restaurant included</li>
+				    <li>코끼리 사파리 공원을 방문하여 코끼리의 다양성과 혈통에 대해 알아보기</li>
+				    <li>박물관과 코끼리 발견 정보 센터에서 두개골, 뿔, 엄니 등 1000개 이상의 화석 관람</li>
+				    <li>성체와 아기 코끼리에게 먹이 주기</li>
+				    <li>곡예, 스포츠, 관객 참여가 특징인 동물 쇼 관람</li>
+				    <li>입장료, 보험, 픽업 서비스 포함</li>
+				    <li>타로 레스토랑에서 뷔페 점심 포함</li>
 				</ul>
 			</div>
 		</div>
 		<div class="panel">
 			<div class="panel-header">
-				<span class="ion-map"></span>&nbsp; Location
+				<span class="ion-ios-map"></span>&nbsp; 위치
 			</div>
 			<div class="panel-body">
 				<div class="col-1">
 					<iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15788.424139256455!2d115.283967!3d-8.391231!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x165ad32430c70f14!2sElephant+Safari+Park+Lodge+Bali!5e0!3m2!1sen!2sid!4v1524497165802" width="600" height="450" frameborder="0" style="border:0" allowfullscreen></iframe>
 				</div>
 				<div class="col-2">
-					<h3>Transportation & Venue Info</h3>
-					<p>Hotel pickup</p>
-					<p>Pickup and drop-off are available within Nusa Dua, Kuta, Seminyak, Sanur and Ubud areas only.</p>
+					<h3>교통편 및 장소 정보</h3>
+					<p>호텔 픽업</p>
+					<p>누사두아, 쿠타, 세미냑, 사누르, 우붓 지역 내에서만 픽업 및 드롭오프 가능합니다.</p>
 				</div>
 			</div>
 		</div>
 		<div class="panel">
 			<div class="panel-body">
-				<form class="form-horizontal">
+				<form class="form-horizontal" id="bookingForm">
 					<div class="input-form">
-						<label>Select Date</label>
-						<input type="date" name="" class="form-control">
+						<label>날짜 선택</label>
+						<input type="date" name="travelDate" id="travelDate" class="form-control" required>
 					</div>
 					<div class="input-form">
-						<label>Number of Pax</label>
-						<select class="form-control">
-							<option value="1">1</option>
-							<option value="2">2</option>
-							<option value="3">3</option>
-							<option value="4">4</option>
+						<label>인원 수</label>
+						<select class="form-control" name="paxCount" id="paxCount" required>
+							<option value="1">1명</option>
+							<option value="2">2명</option>
+							<option value="3">3명</option>
+							<option value="4">4명</option>
 						</select>
+					</div>
+					<div class="input-form">
+						<label>총 결제 금액</label>
+						<div class="total-price" style="font-size: 24px; font-weight: bold; color: #f25601; margin-top: 10px;">
+							₩ 120,000
+						</div>
 					</div>
 					<div class="input-form" id="find">
 						<label></label>
-						<button class="btn btn-ticket btn-orange" style="margin-top: 37px;text-align: right;">Purchase</button>
+						<button type="button" class="btn btn-ticket btn-orange" style="margin-top: 37px;text-align: right;" id="paymentButton">구매하기</button>
 					</div>
 				</form>
 			</div>
@@ -204,49 +213,148 @@
 <section class="section-footer">
 	<div class="row">
 		<div class="col-left">
-			<p>Copyright &copy; 2017</p>
-			<p>Jl. Panglima Sudirman, Caruban Madiun <br>
-			Phone : +62 851 2343 9090 <br>
-			Email : contact@bavel.com </p>
-			<a href="https://www.facebook.com/bestbali/" target="_blank"><span class="ion-social-facebook icon-social"></span></a>
-			<a href="https://www.instagram.com/explorebali/" target="_blank"><span class="ion-social-instagram icon-social"></span></a>
-			<a href="https://twitter.com/hashtag/explorebali?lang=en" target="_blank"><span class="ion-social-twitter icon-social"></span></a>
+			<p>Copyright &copy; 2025</p>
+			<p>서울특별시 강남구 테헤란로 123 <br>
+			전화 : 02-1234-5678 <br>
+			이메일 : contact@trippage.co.kr </p>
+			<a href="https://www.facebook.com/trippage" target="_blank"><span class="ion-social-facebook icon-social"></span></a>
+			<a href="https://www.instagram.com/trippage" target="_blank"><span class="ion-social-instagram icon-social"></span></a>
+			<a href="https://twitter.com/trippage" target="_blank"><span class="ion-social-twitter icon-social"></span></a>
 		</div>
 		<div class="col-right">
-			<b>EXPERIENCE</b>
+			<b>여행 경험</b>
 			<ul>
-				<li><a href="#">Natural</a></li>
-				<li><a href="#">Culture</a></li>
-				<li><a href="#">Religi</a></li>
-				<li><a href="#">Culnary</a></li>
-				<li><a href="#">Adventure</a></li>
+				<li><a href="#">자연</a></li>
+				<li><a href="#">문화</a></li>
+				<li><a href="#">종교</a></li>
+				<li><a href="#">요리</a></li>
+				<li><a href="#">모험</a></li>
 			</ul>
 		</div>
 		<div class="col-right">
-			<b>TRAVEL GUIDE</b>
+			<b>여행 가이드</b>
 			<ul>
-				<li><a href="#">Tourism Guide</a></li>
-				<li><a href="#">Travel Agent</a></li>
-				<li><a href="#">Accomodations</a></li>
-				<li><a href="#">On Budget</a></li>
+				<li><a href="#">관광 가이드</a></li>
+				<li><a href="#">여행사</a></li>
+				<li><a href="#">숙박시설</a></li>
+				<li><a href="#">저예산 여행</a></li>
 			</ul>
 		</div>
 		<div class="col-right">
-			<b>WHAT'S HAPPEN</b>
+			<b>소식</b>
 			<ul>
-				<li><a href="#">News</a></li>
-				<li><a href="#">Event</a></li>
-				<li><a href="#">Tips & Info</a></li>
+				<li><a href="#">뉴스</a></li>
+				<li><a href="#">이벤트</a></li>
+				<li><a href="#">팁 & 정보</a></li>
 			</ul>
 		</div>
 	</div>
 	<div class="footer-bottom">
-		<p><a href="https://github.com/yogs22/tourism-bali-template" rel="noreferer" target="_blank">Tourism Template</a> - Created With <span class="ion-heart red"></span> to create a Lovable Website</p>
-	</div>
+		<p><a href="https://github.com/cscs0829/trippage-page" rel="noreferer" target="_blank">트립페이지</a> - <span class="ion-heart red"></span>으로 만든 사랑스러운 웹사이트</p>
+		</div>
 </section>
 
-<script type="text/javascript" src="js/jquery.js"></script>
-<script type="text/javascript" src="js/main.js"></script>
-<script type="text/javascript" src="js/swipe.js"></script>
+    <script type="text/javascript" src="js/jquery.js"></script>
+    <script type="text/javascript" src="js/main.js"></script>
+    <script type="text/javascript" src="js/jquery.swipebox.min.js"></script>
+    
+    <script>
+        // 구매하기 버튼 클릭 이벤트
+        document.getElementById('paymentButton').addEventListener('click', function() {
+            // 폼 데이터 수집
+            const travelDate = document.getElementById('travelDate').value;
+            const paxCount = document.getElementById('paxCount').value;
+            
+            // 필수 정보 검증
+            if (!travelDate) {
+                alert('여행 날짜를 선택해주세요.');
+                return;
+            }
+            
+            if (!paxCount) {
+                alert('인원 수를 선택해주세요.');
+                return;
+            }
+            
+            // 주문서 페이지로 이동 (URL 파라미터로 정보 전달)
+            const checkoutUrl = `checkout-demo.html?date=${encodeURIComponent(travelDate)}&pax=${encodeURIComponent(paxCount)}`;
+            window.location.href = checkoutUrl;
+        });
+        
+        // 인원 수 변경 시 총 금액 업데이트
+        document.getElementById('paxCount').addEventListener('change', function() {
+            const paxCount = parseInt(this.value);
+            const basePrice = 120000;
+            const totalPrice = basePrice * paxCount;
+            
+            document.querySelector('.total-price').innerHTML = `₩ ${totalPrice.toLocaleString()}`;
+        });
+        
+        // 티켓 찾기 버튼 클릭 시 아래 주문 폼으로 스크롤
+        document.querySelector('.btn-ticket').addEventListener('click', function(e) {
+            e.preventDefault();
+            const targetElement = document.getElementById('find');
+            if (targetElement) {
+                targetElement.scrollIntoView({ 
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        });
+        
+        // 페이지 로드 시 오늘 날짜를 최소 선택 가능 날짜로 설정
+        document.addEventListener('DOMContentLoaded', function() {
+            const today = new Date();
+            const tomorrow = new Date(today);
+            tomorrow.setDate(tomorrow.getDate() + 1);
+            
+            const tomorrowString = tomorrow.toISOString().split('T')[0];
+            document.getElementById('travelDate').min = tomorrowString;
+        });
+        
+        // 스크롤 이벤트로 navbar 스타일 변경
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            const scrollPosition = window.scrollY;
+            
+            if (scrollPosition > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+        
+        // 사이드바 디버깅
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('DOM 로드 완료');
+            
+            // jQuery 확인
+            if (typeof $ !== 'undefined') {
+                console.log('jQuery 로드됨');
+                
+                // 사이드바 토글 버튼 확인
+                const sidebarToggle = $('.sidebar-toggle');
+                console.log('사이드바 토글 버튼:', sidebarToggle.length);
+                
+                // 수동으로 이벤트 추가 (백업)
+                $('.sidebar-toggle').off('click').on('click', function(e) {
+                    console.log('사이드바 토글 클릭됨');
+                    e.preventDefault();
+                    $('.sidebar').addClass('active');
+                    $('.sidebar-overlay').css('visibility', 'visible');
+                });
+                
+                $('.sidebar-overlay, .close').off('click').on('click', function(e) {
+                    console.log('사이드바 닫기 클릭됨');
+                    e.preventDefault();
+                    $('.sidebar').removeClass('active');
+                    $('.sidebar-overlay').css('visibility', 'hidden');
+                });
+            } else {
+                console.error('jQuery가 로드되지 않았습니다');
+            }
+        });
+    </script>
+
 </body>
 </html>
