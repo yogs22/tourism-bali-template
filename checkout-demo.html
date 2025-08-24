@@ -409,6 +409,16 @@
             openModal();
         });
         
+        // 결제 수단별 이름 매핑
+        const paymentMethodNames = {
+            'card': '카드',
+            'transfer': '계좌이체',
+            'phone': '휴대폰',
+            'kakaopay': '카카오페이',
+            'naverpay': '네이버페이',
+            'tosspay': '토스페이'
+        };
+        
         // 실제 결제 처리 함수
         async function processPayment() {
             // 로딩 표시
@@ -428,27 +438,17 @@
                         customerName: '홍길동',
                         customerEmail: 'demo@trippage.co.kr',
                         customerMobilePhone: '01012345678',
-                        successUrl: `${window.location.origin}/trippage/success.html`,
+                        successUrl: `${window.location.origin}/trippage/my-reservation.html?orderId=${orderId}&orderName=${encodeURIComponent('코끼리 사파리 공원 (데모)')}&method=${encodeURIComponent(paymentMethodNames[selectedPaymentMethod] || '카드')}&amount=${totalAmount}&paymentKey=test_payment_key_${Date.now()}`,
                         failUrl: `${window.location.origin}/trippage/fail.html`,
                     });
                 } else {
                     // 시뮬레이션 모드
                     console.log('시뮬레이션 결제 진행 중...');
                     
-                    // 결제 수단별 시뮬레이션
-                    const paymentMethodNames = {
-                        'card': '카드',
-                        'transfer': '계좌이체',
-                        'phone': '휴대폰',
-                        'kakaopay': '카카오페이',
-                        'naverpay': '네이버페이',
-                        'tosspay': '토스페이'
-                    };
-                    
-                    // 2초 후 성공 페이지로 이동 (시뮬레이션)
+                    // 2초 후 예약 페이지로 이동 (시뮬레이션)
                     setTimeout(() => {
-                        const successUrl = `success.html?orderId=${orderId}&orderName=${encodeURIComponent('코끼리 사파리 공원 (데모)')}&method=${encodeURIComponent(paymentMethodNames[selectedPaymentMethod])}&amount=${totalAmount}&paymentKey=test_payment_key_${Date.now()}`;
-                        window.location.href = successUrl;
+                        const reservationUrl = `my-reservation.html?orderId=${orderId}&orderName=${encodeURIComponent('코끼리 사파리 공원 (데모)')}&method=${encodeURIComponent(paymentMethodNames[selectedPaymentMethod])}&amount=${totalAmount}&paymentKey=test_payment_key_${Date.now()}`;
+                        window.location.href = reservationUrl;
                     }, 2000);
                 }
                 

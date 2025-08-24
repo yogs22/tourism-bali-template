@@ -1,5 +1,29 @@
 ﻿/* - - - - - - - - - - - - - - - - - - - - - - - - - - */
 
+/* CSS Variables for Common Colors */
+:root {
+    --primary-color: #f25601;
+    --secondary-color: #ea1350;
+    --accent-color: #667eea;
+    --success-color: #28a745;
+    --danger-color: #dc3545;
+    --warning-color: #ffc107;
+    --info-color: #17a2b8;
+    --light-color: #f8f9fa;
+    --dark-color: #343a40;
+    --white: #ffffff;
+    --black: #000000;
+    --gray-100: #f8f9fa;
+    --gray-200: #e9ecef;
+    --gray-300: #dee2e6;
+    --gray-400: #ced4da;
+    --gray-500: #adb5bd;
+    --gray-600: #6c757d;
+    --gray-700: #495057;
+    --gray-800: #343a40;
+    --gray-900: #212529;
+}
+
 /* -- Montserrat Font */
 @font-face {
 	font-family: "Montserrat-Light";
@@ -109,7 +133,7 @@ a {
   text-decoration: none;
   background-color: transparent;
   cursor: pointer;
-  color: #f25601;
+  color: var(--primary-color);
   -webkit-text-decoration-skip: objects; }
 
 .container {
@@ -167,6 +191,11 @@ hr {
 
 /* -- Button -- */
 
+/* Common Transitions */
+* {
+  transition: all 0.3s ease;
+}
+
 .btn {
   padding: 12px 32px;
   border: 1px solid transparent;
@@ -222,8 +251,8 @@ hr {
 }
 
 .btn-orange {
-  background: #f25601;
-  color: white;
+  background: var(--primary-color);
+  color: var(--white);
 }
 
 .btn-orange:hover {
@@ -307,7 +336,7 @@ hr {
 }
 
 .section-line {
-  background: #F9690E;
+  background: var(--primary-color);
   width: 80px;
   height: 5px;
   margin: 0 auto;
@@ -464,17 +493,17 @@ hr {
 }
 
 .navbar.scrolled ul li a {
-  color: #ea1350 !important;
+  color: var(--secondary-color) !important;
   font-size: 13px;
 }
 
 .navbar.scrolled .navbar-title {
-  color: #ea1350 !important;
+  color: var(--secondary-color) !important;
 }
 
 .navbar.scrolled .btn-login {
-  border: 2px solid #ea1350;
-  color: #ea1350;
+  border: 2px solid var(--secondary-color);
+  color: var(--secondary-color);
   position: relative;
   overflow: hidden;
 }
@@ -486,7 +515,7 @@ hr {
   left: 0;
   width: 100%;
   height: 100%;
-  background: #ea1350;
+  background: var(--secondary-color);
   transform: translateX(-100%);
   transition: transform 0.3s ease;
   z-index: -1;
@@ -497,8 +526,8 @@ hr {
 }
 
 .navbar.scrolled .btn-login:hover {
-  color: #fff;
-  border: 2px solid #ea1350;
+  color: var(--white);
+  border: 2px solid var(--secondary-color);
   box-shadow: 0px 4px 4px rgba(0,0,0,0.3);
 }
 
@@ -510,10 +539,7 @@ hr {
 .navbar.destination-navbar .navbar-bars .navbar-title,
 .navbar.destination-navbar .navbar-item .navbar-title,
 .navbar.single-destination-navbar .navbar-bars .navbar-title,
-.navbar.single-destination-navbar .navbar-item .navbar-title {
-  color: #fff !important;
-}
-
+.navbar.single-destination-navbar .navbar-item .navbar-title,
 .navbar.gallery-navbar .navbar-item ul li a,
 .navbar.news-navbar .navbar-item ul li a,
 .navbar.destination-navbar .navbar-item ul li a,
@@ -554,54 +580,50 @@ hr {
 /* Gallery, News, Destination, Single-Destination Pages Navbar - Scrolled State */
 .navbar.gallery-navbar.scrolled .navbar-bars .navbar-title,
 .navbar.gallery-navbar.scrolled .navbar-item .navbar-title,
-.navbar.news-navbar.scrolled .navbar-bars .navbar-title,
 .navbar.news-navbar.scrolled .navbar-item .navbar-title,
 .navbar.destination-navbar.scrolled .navbar-bars .navbar-title,
 .navbar.destination-navbar.scrolled .navbar-item .navbar-title,
 .navbar.single-destination-navbar.scrolled .navbar-bars .navbar-title,
-.navbar.single-destination-navbar.scrolled .navbar-item .navbar-title {
-  color: #ea1350 !important;
-}
-
+.navbar.single-destination-navbar.scrolled .navbar-item .navbar-title,
 .navbar.gallery-navbar.scrolled .navbar-item ul li a,
 .navbar.news-navbar.scrolled .navbar-item ul li a,
 .navbar.destination-navbar.scrolled .navbar-item ul li a,
 .navbar.single-destination-navbar.scrolled .navbar-item ul li a {
-  color: #ea1350 !important;
+  color: var(--secondary-color) !important;
 }
 
 .navbar.gallery-navbar.scrolled .btn-login,
 .navbar.news-navbar.scrolled .btn-login,
 .navbar.destination-navbar.scrolled .btn-login,
 .navbar.single-destination-navbar.scrolled .btn-login {
-  border: 2px solid #ea1350 !important;
-  color: #ea1350 !important;
+  border: 2px solid var(--secondary-color) !important;
+  color: var(--secondary-color) !important;
 }
 
 .navbar.gallery-navbar.scrolled .btn-login::before,
 .navbar.news-navbar.scrolled .btn-login::before,
 .navbar.destination-navbar.scrolled .btn-login::before,
 .navbar.single-destination-navbar.scrolled .btn-login::before {
-  background: #ea1350;
+  background: var(--secondary-color);
 }
 
 .navbar.gallery-navbar.scrolled .btn-login:hover,
 .navbar.news-navbar.scrolled .btn-login:hover,
 .navbar.destination-navbar.scrolled .btn-login:hover,
 .navbar.single-destination-navbar.scrolled .btn-login:hover {
-  color: #fff !important;
-  border: 2px solid #ea1350 !important;
+  color: var(--white) !important;
+  border: 2px solid var(--secondary-color) !important;
 }
 
 .navbar.gallery-navbar.scrolled ul li a:after,
 .navbar.news-navbar.scrolled ul li a:after,
 .navbar.destination-navbar.scrolled ul li a:after,
 .navbar.single-destination-navbar.scrolled ul li a:after {
-  background: #f25601 !important;
+  background: var(--primary-color) !important;
 }
 
 .navbar.scrolled ul li a:after {
-  background: #f25601 !important;
+  background: var(--primary-color) !important;
 }
 
 .navbar.scrolled ul li a:hover::after {
@@ -729,7 +751,7 @@ hr {
 
 .login-form h3 {
   font-family: "Lobster";
-  color: #ea1350;
+  color: var(--secondary-color);
   font-size: 30px;
 }
 
@@ -790,9 +812,9 @@ hr {
 .login-form .login .form-input button {
   border-radius: 30px;
   opacity: 1;
-  color: #FFF;
-  background: #f5593d;
-  border-color: #f5593d;
+  color: var(--white);
+  background: var(--primary-color);
+  border-color: var(--primary-color);
   width: 100%;
   padding: 0.5rem 18px;
   box-shadow: none;
@@ -946,7 +968,7 @@ hr {
 .about-head h3 {
   font-family: "Lobster";
   text-align: center;
-  color: #ea1350;
+  color: var(--secondary-color);
   font-size: 55px;
   font-weight: bold;
 }
@@ -1127,7 +1149,7 @@ hr {
 .section-discover-body .col .caption .line {
   width: 30px;
   height: 4px;
-  background: #F9690E;
+  background: var(--primary-color);
   margin: 0 auto;
   margin-bottom: 10px;
   margin-top: -10px;
@@ -1614,7 +1636,7 @@ hr {
 }
 
 .text-bottom {
-  color: #f25601;
+  color: var(--primary-color);
   font-weight: bold;
 }
 
@@ -1728,7 +1750,7 @@ ul.breadcrumb li+li:before {
 }
 
 ul.breadcrumb li a {
-  color: #f25601;
+  color: var(--primary-color);
   text-decoration: none;
 }
 
@@ -1774,8 +1796,8 @@ ul.breadcrumb li a:hover {
 }
 
 .pagination .pagin-number.active {
-  background: #f25601;
-  color: white;
+  background: var(--primary-color);
+  color: var(--white);
 }
 
 .pagination .pagin-arrow i {
@@ -1996,8 +2018,8 @@ ul.breadcrumb li a:hover {
 
 .section-archive .aside .aside-content .content-title {
   clip-path: polygon(0px 0px, 100% 0px, 82.8033% 100%, 0% 100%) !important;
-  background: #f25601;
-  color: white;
+  background: var(--primary-color);
+  color: var(--white);
   padding: 10px;
 }
 
@@ -2044,8 +2066,8 @@ ul.breadcrumb li a:hover {
 .btn-search {
   border: none;
   padding: 10px 16px;
-  background: #f25601;
-  color: white;
+  background: var(--primary-color);
+  color: var(--white);
   border-radius: 5px;
   margin-left: 10px;
 }
@@ -2053,19 +2075,20 @@ ul.breadcrumb li a:hover {
 /* -- Section Gallery -- */
 
 .section-gallery .row {
-    display: -ms- flexbox;
+    display: -ms-flexbox;
     display: flex;
-    -ms- flex-wrap: wrap;
+    -ms-flex-wrap: wrap;
     flex-wrap: wrap;
     padding: 0 4px;
     margin: 20px 0;
-  }
+}
+
 .section-gallery .column {
-    -ms- flex: 25%;
+    -ms-flex: 25%;
     flex: 25%;
     max-width: 25%;
     padding: 0 4px;
-  }
+}
 
 .section-gallery .wrapper {
   width: 100%;
@@ -2102,14 +2125,15 @@ ul.breadcrumb li a:hover {
 
 @media screen and (max-width: 800px) {
   .section-gallery .column {
-    -ms- flex: 50%;
+    -ms-flex: 50%;
     flex: 50%;
     max-width: 50%;
   }
 }
+
 @media screen and (max-width: 600px) {
   .section-gallery .column {
-    -ms- flex: 100%;
+    -ms-flex: 100%;
     flex: 100%;
     max-width: 100%;
   }
@@ -2306,3 +2330,4 @@ ul.breadcrumb li a:hover {
 .section-ticket .body .panel .panel-body form .input-form select {
   margin-top: 15px;
 }
+
